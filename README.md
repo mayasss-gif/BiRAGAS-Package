@@ -40,9 +40,14 @@ it. This page is the public face of the package; those are not.
 For the same reason this page does not carry the confidentiality marking that those documents do.
 A page anyone can open, that calls itself confidential, is wrong about itself.
 
+## The five columns are Y1 to Y5
+
+The model is shown by position rather than by calendar year, so nothing here is tied to a
+particular start date. Y1 is the first commercial year.
+
 ## Read these as projections
 
-BiRAGAS has no revenue and no paying customers today. Every figure from 2027 onward is a modelled
+BiRAGAS has no revenue and no paying customers today. Every figure from Y1 onward is a modelled
 outcome built on stated assumptions, not a forecast. The assumptions behind each line are
 available in full.
 
